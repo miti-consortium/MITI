@@ -27,7 +27,7 @@ Protocol ID(s):
   type: doi
   significance: required
 Software and Version:
-  description: method(s) and parameters used for any quality control, transformation,
+  description: DOI of a published paper or public protocol (e.g. protocols.io) describing the method(s) and parameters used for any quality control, transformation,
     and visualization to create this image
   type: doi
   significance: required

@@ -248,7 +248,7 @@ Fiducial marker:
   - Fluorescent beads
   - Grid slides (hemocytometer)
   - Adhesive markers
-  significance: required  (unless n/a)
+  significance: recommended
 Mounting medium:
   description: The solution in which the specimen is embedded, generally under a cover
     glass. It may be liquid, gum or resinous, soluble in water, alcohol or other solvents
