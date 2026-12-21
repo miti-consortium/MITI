@@ -23,33 +23,33 @@ Target name:
   type: string
   significance: required
 Antibody Name:
-  description: short descriptive name for this antibody
+  description: short descriptive name for this antibody. Leave blank for channels without an antibody, such as nuclear stains
   type: string
-  significance: required
+  significance: recommended
 RRID identifier:
-  description: Research Resource Identifier
+  description: Research Resource Identifier. Leave blank for channels without an antibody, such as nuclear stains
   type: rrid
-  significance: required
+  significance: recommended
 Fluorophore:
-  description: Fluorescent dye label
+  description: Fluorescent dye label. Each channel should fill in one label group (Fluorophore, Metal isotope or Oligo barcode)
   type: string
-  significance: required
+  significance: recommended
 Clone:
-  description: Unique clone identifier
+  description: Unique clone identifier. Leave blank for channels without an antibody, such as nuclear stains
   type: string
-  significance: required
+  significance: recommended
 Lot:
-  description: lot number from vendor
+  description: lot number from vendor. Leave blank for channels without an antibody, such as nuclear stains
   type: string
-  significance: required
+  significance: recommended
 Vendor:
-  description: Vendor name
+  description: Vendor name. Leave blank for channels without an antibody, such as nuclear stains
   type: string
-  significance: required
+  significance: recommended
 'Catalog #':
-  description: catalog number from vendor
+  description: catalog number from vendor. Leave blank for channels without an antibody, such as nuclear stains
   type: string
-  significance: required
+  significance: recommended
 Excitation wavelength:
   description: center/peak of the excitation spectrum (nm)
   type: float
@@ -67,21 +67,21 @@ Emission bandwidth:
   type: float
   significance: recommended
 'Metal isotope: Element':
-  description: Element abbreviation
+  description: Element abbreviation. Each channel should fill in one label group (Fluorophore, Metal isotope or Oligo barcode)
   type: string
-  significance: required
+  significance: recommended
 'Metal isotope: Mass':
-  description: Element mass number
+  description: Element mass number. Each channel should fill in one label group (Fluorophore, Metal isotope or Oligo barcode)
   type: integer
-  significance: required
+  significance: recommended
 'Oligo barcode: upper strand':
-  description: DNA barcode used for labeling
+  description: DNA barcode used for labeling. Each channel should fill in one label group (Fluorophore, Metal isotope or Oligo barcode)
   type: string
-  significance: required
+  significance: recommended
 'Oligo barcode: lower strand':
-  description: DNA barcode used for labeling
+  description: DNA barcode used for labeling. Each channel should fill in one label group (Fluorophore, Metal isotope or Oligo barcode)
   type: string
-  significance: required
+  significance: recommended
 Dilution:
   description: Final dilution ratio used in experiment
   type: string
