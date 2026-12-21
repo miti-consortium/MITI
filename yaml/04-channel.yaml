@@ -78,7 +78,7 @@ Emission bandwidth:
   description: DNA barcode used for labeling
   type: string
   significance: required
-'Oligo barcode:  lower strand':
+'Oligo barcode: lower strand':
   description: DNA barcode used for labeling
   type: string
   significance: required
