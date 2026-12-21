@@ -54,11 +54,9 @@ Antigen Retrieval Method:
     retrieval (PIER) digests them with an enzyme.
   type: string
   valid-values:
-  - Heat-induced epitope retrieval (HIER)
-  - Protease-induced epitope retrieval (PIER)
-  - HIER and PIER
-  - None
-  - Not applicable
+  - Heat-induced epitope retrieval
+  - Protease-induced epitope retrieval
+  - Heat- and protease-induced epitope retrieval
   significance: recommended
 Antigen Retrieval Solution:
   description: Buffer or enzyme solution used for antigen retrieval, with its concentration
@@ -78,8 +76,6 @@ Antigen Retrieval Heating Device:
   - Microwave oven
   - Water bath
   - Automated stainer
-  - Other
-  - Not applicable
   significance: recommended
 Antigen Retrieval Temperature:
   description: Temperature of the antigen retrieval step, in degrees Celsius
@@ -88,7 +84,7 @@ Antigen Retrieval Temperature:
 Antigen Retrieval Duration:
   description: Time held at the antigen retrieval temperature, in minutes, not counting
     heating up or cooling down
-  type: integer
+  type: float
   significance: recommended
 Acquisition software:
   description: method(s) and parameters used for any acquisition/ transformation/
